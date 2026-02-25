@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantor Imigrasi Nusantara Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-passport"></i> Imigrasi<span>Digital</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="gallery.html">Galeri</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Pelayanan Imigrasi Cepat & Transparan</h1>
+            <p>Mengurus paspor dan izin tinggal kini lebih mudah, modern, dan profesional dengan sistem digital kami.</p>
+            <div class="hero-buttons">
+                <a href="#quota-live" class="btn btn-primary">Cek Kuota</a>
+                <a href="#services" class="btn btn-outline">Layanan Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="quota-live" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="live-indicator"></span> Monitoring Kuota Real-Time
+            </h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #64748b;">Pantau ketersediaan slot antrean paspor untuk hari ini secara langsung.</p>
+            
+            <div class="quota-dashboard">
+                <div class="quota-monitor-card">
+                    <div class="quota-header">
+                        <h3>Paspor Biasa 48H</h3>
+                        <span class="badge-date" id="current-date">Hari Ini</span>
+                    </div>
+                    <div class="quota-body">
+                        <div class="number-display" id="quota-biasa">50</div>
+                        <p class="status-text">Slot Tersedia</p>
+                        <div class="progress-bg">
+                            <div class="progress-fill" id="bar-biasa" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quota-monitor-card">
+                    <div class="quota-header">
+                        <h3>Paspor Elektronik</h3>
+                        <span class="badge-date">Hari Ini</span>
+                    </div>
+                    <div class="quota-body">
+                        <div class="number-display" id="quota-elektronik">35</div>
+                        <p class="status-text">Slot Tersedia</p>
+                        <div class="progress-bg">
+                            <div class="progress-fill" id="bar-elektronik" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quota-monitor-card">
+                    <div class="quota-header">
+                        <h3>Layanan Prioritas</h3>
+                        <span class="badge-date">Lansia/Balita</span>
+                    </div>
+                    <div class="quota-body">
+                        <div class="number-display" id="quota-prioritas">15</div>
+                        <p class="status-text">Slot Tersedia</p>
+                        <div class="progress-bg">
+                            <div class="progress-fill" id="bar-prioritas" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Layanan Unggulan</h2>
+            <div class="grid-card">
+                <div class="card">
+                    <div class="icon-box"><i class="fa-solid fa-solidLarge fa-passport"></i></div>
+                    <h3>Paspor Baru</h3>
+                    <p>Pembuatan paspor elektronik & biasa dengan antrean online yang terintegrasi.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fa-solid fa-rotate"></i></div>
+                    <h3>Perpanjangan</h3>
+                    <p>Layanan prioritas penggantian paspor habis masa berlaku atau halaman penuh.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fa-solid fa-plane-departure"></i></div>
+                    <h3>Visa & Izin Tinggal</h3>
+                    <p>Pengurusan dokumen WNA dan izin tinggal terbatas (KITAS/KITAP).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Imigrasi Digital</h3>
+                <p>Membangun pelayanan publik kelas dunia yang humanis dan akuntabel.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Kontak Kami</h3>
+                <p style="margin-bottom: 10px;">
+                    <i class="fa-solid fa-location-dot"></i> 
+                    Jl. Letnan Jendral Sutoyo No.122, Parit Tokaya, Kec. Pontianak Selatan, Kalimantan Barat 78121
+                </p>
+                <p>
+                    <i class="fa-solid fa-envelope"></i> 
+                    infokim.kanimptk@gmail.com
+                </p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 Kantor Imigrasi Nusantara Digital. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

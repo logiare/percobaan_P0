@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kantor Imigrasi Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Selamat Datang</h2>
+                <p>Silakan masuk atau daftar akun baru.</p>
+            </div>
+
+            <div class="auth-toggle">
+                <button id="loginBtn" class="active" onclick="switchForm('login')">Masuk</button>
+                <button id="registerBtn" onclick="switchForm('register')">Daftar</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <div class="input-group-modern-auth">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group-modern-auth">
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <input type="password" id="loginPass" placeholder="Password" required>
+                    <i class="fa-solid fa-eye toggle-pass" onclick="togglePassword('loginPass')"></i>
+                </div>
+                <a href="#" class="forgot-pass">Lupa Password?</a>
+                <button type="submit" class="btn-block">Masuk Sekarang</button>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden">
+                <div class="input-group-modern-auth">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" placeholder="Nama Lengkap" required>
+                </div>
+                <div class="input-group-modern-auth">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group-modern-auth">
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <input type="password" id="regPass" placeholder="Password" required>
+                    <i class="fa-solid fa-eye toggle-pass" onclick="togglePassword('regPass')"></i>
+                </div>
+                <button type="submit" class="btn-block">Daftar Akun</button>
+            </form>
+
+            <div class="back-home">
+                <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
